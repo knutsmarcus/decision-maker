@@ -19,7 +19,7 @@ interface Item {
 interface Spin {
   id: string;
   itemName: string;
-  spunAt: string;
+  spunAt: string | Date;
 }
 
 interface ListDetailClientProps {
